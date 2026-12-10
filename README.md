@@ -76,4 +76,4 @@ MIT License
 
 ---
 
-**Author:** [Yiming Shen](https://yimings.com.cn) · ORCID [0009-0004-6282-3755](https://orcid.org/0009-0004-6282-3755) · Project page: [yimings.com.cn/portfolio/2026-app-msda-bench/](https://yimings.com.cn/portfolio/2026-app-msda-bench/)
+**Maintainer:** [Yiming Shen](https://yimings.com.cn) · ORCID [0009-0004-6282-3755](https://orcid.org/0009-0004-6282-3755) · Project page: [yimings.com.cn/portfolio/2026-app-msda-bench/](https://yimings.com.cn/portfolio/2026-app-msda-bench/)
